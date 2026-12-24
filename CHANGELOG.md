@@ -6,6 +6,6 @@
 - Four themes, a frosted glass effect and animated petals
 - Document and image attachments, image and video generation
 - Model catalogue covering Ollama, Hugging Face, ModelScope and GitHub
-- Installer with update, relocation and removal, and support for an existing Ollama installation
+- Installer in English and Russian with update, relocation and removal, and support for an existing Ollama installation
 - Browser version for macOS and Linux (beta)
 - Theme switching time reduced from about 1 s to about 0.05 s

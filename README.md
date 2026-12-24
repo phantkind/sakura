@@ -39,7 +39,7 @@ https://github.com/user-attachments/assets/1d2f980a-543c-4104-bbfd-be5a6cd53736
 |:---:|:---:|
 | <img src="assets/installer-welcome.webp" alt="Installer, welcome page"> | <img src="assets/installer-progress.webp" alt="Installer, progress page"> |
 
-The application takes about 3 MB; models are downloaded separately. A custom installer handles installation, updates, relocation and removal, and can use an existing Ollama installation. The installer is currently available in Russian only.
+The application takes about 3 MB; models are downloaded separately. A custom installer handles installation, updates, relocation and removal, and can use an existing Ollama installation. The installer is available in English and Russian.
 
 ## Technical overview
 
