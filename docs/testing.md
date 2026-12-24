@@ -5,9 +5,15 @@ Test environment: one computer with Windows 11 and an NVIDIA RTX 3060. All conve
 | Area | Result |
 |---|---|
 | Buttons and navigation in small and large windows | 23 of 23 checks passed |
-| Random input, two runs of 25 seconds | 205 and 454 actions, no crashes |
+| Random input for 25 seconds | 544 actions, no crashes |
 | Corrupted settings, forged conversations, missing files | Handled correctly |
-| Theme switching with glass and strong blur | About 0.05 s, previously about 1 s |
+| Theme switching with glass and strong blur | 0.08 to 0.22 s in 23 of 24 switches, 0.53 s once, previously about 1 s |
+| Memory in a conversation of 58 messages | Llama 3.2 3B and Phi-4 mini recalled the first message |
+| Photo with a model that supports images | Passed with Qwen3-VL 2B; text-only models give a clear message |
+| Full installation with a model download | Passed with Llama 3.2 3B, Phi-4 mini and Mistral 7B |
+| Word, Excel, UTF-16 and damaged attachments | Passed |
+| Browser version: forged logins, foreign paths, oversized requests | No access gained |
+| Start time, memory | 0.5 s to the window (1.2 s the first time), 131 MB |
 | Installation, update, relocation, removal | Passed |
 | Installer pages in English and Russian | Passed |
 | External connections during an ordinary conversation | None |

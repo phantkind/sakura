@@ -15,6 +15,8 @@
 | A 109 KB image could consume over 1 GB of memory | Image dimensions are checked before decoding |
 | A library with a system name placed next to the installer could be loaded | Such libraries are loaded only from the Windows system folder |
 | An encrypted conversation could be replaced with an unencrypted one | Unencrypted replacements are rejected |
+| A command hidden in an attached file could replace the user's question | The question is sent after the file text; small models still fail in some cases |
+| fflate 0.8.2 could loop forever on a damaged archive | Updated to 0.8.4, on top of the existing check |
 | Another account on the computer could occupy the model runtime port | The owner of the port is verified before connecting |
 
 ## Known limitations

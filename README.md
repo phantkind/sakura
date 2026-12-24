@@ -27,7 +27,8 @@ Sakura is a desktop application for working with local language models. Once a m
 ## Key features
 
 - **Local inference.** Models run on the user's processor or graphics card.
-- **Document and image input.** Supports text documents, spreadsheets, PDF files and photos.
+- **Long conversation memory.** The model receives as much of the conversation as fits into its memory, up to 16,384 tokens on computers with 16 GB of RAM, and the window says when the beginning no longer fits.
+- **Document and image input.** Supports text documents of up to 24,000 characters (12,000 with less than 16 GB of RAM), spreadsheets, PDF files and photos. Photos work with any selected model that supports images.
 - **Image and video generation.** Pictures and short clips are created on the same computer.
 - **Model catalogue.** Search across Ollama, Hugging Face, ModelScope and GitHub.
 - **Encrypted storage.** Conversations are protected with AES-256 and can be restored with a recovery key.
@@ -63,6 +64,6 @@ Issues I identified during manual testing include a window freeze on theme chang
 
 ## Source code
 
-The source code is kept in a private repository. Access for employers is available on request.
+The source code is kept in a private repository. Access for employers is available on request: phantkindw@gmail.com.
 
 © 2026 Mykhailo Makhrov. All rights reserved.
