@@ -8,9 +8,9 @@ Sakura is a desktop application for working with local language models. Once a m
 
 ## Product video
 
-https://github.com/user-attachments/assets/0fbff4e8-874a-42ca-9a45-ef2729fd48b1
+<a href="https://phantkind.github.io/sakura/"><img src="assets/film-promo.jpg" alt="Watch the 32 second product video" width="100%"></a>
 
-*32 seconds, with sound*
+*[Watch the video](https://phantkind.github.io/sakura/), 32 seconds, with sound*
 
 ## Interface
 
