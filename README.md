@@ -8,7 +8,7 @@ You download a model once and keep chatting without internet. There is no accoun
 
 ## Film
 
-<a href="video/sakura-promo.mp4"><img src="assets/film-promo.jpg" alt="Watch the 32 second promo" width="100%"></a>
+https://github.com/user-attachments/assets/1d2f980a-543c-4104-bbfd-be5a6cd53736
 
 *Promo, 32 seconds, with sound*
 
@@ -57,14 +57,8 @@ I came up with Sakura, set the goals, made the product decisions, tested it by h
 
 Some problems I found by using it: the window froze when the theme changed, a heading moved in small windows, there was no way back from the trash. All of them are fixed.
 
-## The full story
-
-<a href="video/sakura-case-study.mp4"><img src="assets/film-resume.jpg" alt="Watch the 5 minute case study" width="100%"></a>
-
-*How it was made, 5 minutes, with sound*
-
 ## Source code
 
 The code is in a private repository. I can open access for an employer or show it on a call.
 
-© 2026. All rights reserved.
+© 2026 Mykhailo Makhrov. All rights reserved.
