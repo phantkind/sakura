@@ -1,0 +1,267 @@
+1
+00:00:00,700 --> 00:00:05,340
+From concept to working desktop application, in three working days.
+
+2
+00:00:05,790 --> 00:00:08,575
+Designed, directed and tested by me.
+
+3
+00:00:08,575 --> 00:00:09,629
+Built with AI.
+
+4
+00:00:10,080 --> 00:00:14,842
+I worked side by side with two AI partners, ChatGPT and Claude.
+
+5
+00:00:14,842 --> 00:00:16,480
+This is how we did it.
+
+6
+00:00:19,550 --> 00:00:23,298
+Sakura is a private AI chat that runs on your own computer.
+
+7
+00:00:23,298 --> 00:00:26,110
+You don't need an account or a cloud service.
+
+8
+00:00:26,560 --> 00:00:29,069
+It runs local models through Ollama.
+
+9
+00:00:29,069 --> 00:00:32,800
+It can read documents, create pictures and make videos.
+
+10
+00:00:33,250 --> 00:00:35,490
+Chats are encrypted on the disk.
+
+11
+00:00:38,560 --> 00:00:46,240
+It started on the night of December twentieth, with one idea: a private AI assistant that runs on your own computer.
+
+12
+00:00:46,690 --> 00:00:50,849
+I developed the concept together with ChatGPT, step by step.
+
+13
+00:00:51,300 --> 00:00:53,830
+The first version was a plain web page.
+
+14
+00:00:53,830 --> 00:00:56,739
+That afternoon, it had its own Windows window.
+
+15
+00:00:57,190 --> 00:00:59,840
+The next day came settings and themes.
+
+16
+00:00:59,840 --> 00:01:04,870
+On December twenty-third, we added an installer, encryption and a website.
+
+17
+00:01:07,940 --> 00:01:10,820
+I wrote about a hundred and sixty-five messages.
+
+18
+00:01:11,270 --> 00:01:18,310
+I estimate I spent about nine and a half hours at the keyboard, counting gaps between messages up to ten minutes each.
+
+19
+00:01:18,759 --> 00:01:24,199
+The two AI systems worked for about eleven hours altogether, sometimes in parallel.
+
+20
+00:01:27,270 --> 00:01:30,149
+I set the goals and made the product decisions.
+
+21
+00:01:30,600 --> 00:01:33,143
+ChatGPT was my partner from day one.
+
+22
+00:01:33,143 --> 00:01:39,880
+Together we shaped the concept, built the early versions, and worked out the layouts and pictures.
+
+23
+00:01:40,329 --> 00:01:42,905
+Claude was my partner in engineering.
+
+24
+00:01:42,905 --> 00:01:46,089
+That meant the installer, encryption and tests.
+
+25
+00:01:46,539 --> 00:01:49,905
+The AI systems wrote the code, under my direction.
+
+26
+00:01:49,905 --> 00:01:51,820
+This voice is synthetic, too.
+
+27
+00:01:54,890 --> 00:01:56,905
+My working routine was simple.
+
+28
+00:01:56,905 --> 00:01:59,700
+I'd describe what I wanted in plain words.
+
+29
+00:01:59,700 --> 00:02:01,130
+The AI would build it.
+
+30
+00:02:01,580 --> 00:02:05,580
+I'd open the program, try it, and explain what to improve.
+
+31
+00:02:06,030 --> 00:02:10,746
+After a fix came automatic checks, a backup, and the next request.
+
+32
+00:02:10,746 --> 00:02:13,070
+I kept thirty-six earlier builds.
+
+33
+00:02:16,140 --> 00:02:18,290
+A working app wasn't enough for me.
+
+34
+00:02:18,290 --> 00:02:20,619
+It had to look like a finished product.
+
+35
+00:02:21,070 --> 00:02:27,470
+So I set a higher bar, and asked for a complete redesign, from the icon to the website.
+
+36
+00:02:27,920 --> 00:02:31,262
+That evening, I had five design directions to compare.
+
+37
+00:02:31,262 --> 00:02:35,760
+I chose the second one, with its quiet typography and photographic detail.
+
+38
+00:02:38,829 --> 00:02:42,510
+Here's the earlier chat, and here's the redesign.
+
+39
+00:02:42,960 --> 00:02:49,840
+That same night, we rebuilt the program, installer, website, posters and films around that choice.
+
+40
+00:02:50,290 --> 00:02:54,769
+I also compared several voice takes, and chose the one that sounded most natural.
+
+41
+00:02:57,839 --> 00:03:01,702
+Testing it myself caught things that mattered in everyday use.
+
+42
+00:03:01,702 --> 00:03:04,399
+Black windows flashed when I closed the app.
+
+43
+00:03:04,850 --> 00:03:07,841
+A heading slid sideways in a small window.
+
+44
+00:03:07,841 --> 00:03:09,650
+A save button was missing.
+
+45
+00:03:10,100 --> 00:03:13,780
+And once I opened the trash, there was no way back to a chat.
+
+46
+00:03:16,849 --> 00:03:18,896
+Then I ordered a security review.
+
+47
+00:03:18,896 --> 00:03:22,929
+It showed that a nineteen kilobyte Word file could freeze the chat.
+
+48
+00:03:23,379 --> 00:03:26,739
+A small picture could use over a gigabyte of memory.
+
+49
+00:03:27,189 --> 00:03:30,748
+A fake system library could load beside the installer.
+
+50
+00:03:30,748 --> 00:03:34,695
+An encrypted chat could be replaced with an unencrypted one.
+
+51
+00:03:34,695 --> 00:03:35,989
+All of it was fixed.
+
+52
+00:03:39,059 --> 00:03:41,619
+We closed twenty issues in three rounds.
+
+53
+00:03:42,070 --> 00:03:47,510
+Automated tests covered buttons and navigation, damaged settings, and installation.
+
+54
+00:03:47,959 --> 00:03:54,673
+One test pressed controls at random, four hundred and fifty-four times in twenty-five seconds.
+
+55
+00:03:54,673 --> 00:03:56,439
+The program didn't crash.
+
+56
+00:03:59,510 --> 00:04:02,230
+I also wanted to know what it cost to run.
+
+57
+00:04:02,230 --> 00:04:07,670
+On my computer, the first plain window used a hundred and sixteen megabytes of memory.
+
+58
+00:04:08,120 --> 00:04:14,200
+With animation at two hundred and forty frames per second, an early build used a hundred and ninety.
+
+59
+00:04:14,650 --> 00:04:19,290
+Processor use rose from about a quarter of a percent to one point six percent.
+
+60
+00:04:22,360 --> 00:04:24,242
+The next steps are clear.
+
+61
+00:04:24,242 --> 00:04:29,240
+So far, I've tested on my own computer, so more computers come first.
+
+62
+00:04:29,690 --> 00:04:33,690
+Then real Mac and Linux machines, for the browser version.
+
+63
+00:04:34,140 --> 00:04:39,420
+After that, an outside security audit, and a paid code signature for Windows.
+
+64
+00:04:42,490 --> 00:04:44,941
+I learned to work with two AI partners.
+
+65
+00:04:44,941 --> 00:04:51,130
+I give them different jobs, work within a limited budget, and stay precise about what needs changing.
+
+66
+00:04:51,580 --> 00:04:54,940
+I learned when to ask for another version, and when to stop.
+
+67
+00:04:55,390 --> 00:04:57,630
+That's the work I can bring to a team.
