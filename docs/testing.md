@@ -1,14 +1,14 @@
 # Testing
 
-One computer: Windows 11, RTX 3060. All chats in the tests are invented.
+Test environment: one computer with Windows 11 and an NVIDIA RTX 3060. All conversations used in the tests are fictional.
 
-| Check | Result |
+| Area | Result |
 |---|---|
-| Buttons and navigation, small and large windows | 23 of 23 |
-| Random presses for 25 seconds, two runs | 205 and 454 presses, no crash |
-| Broken settings, forged chats, lost files | handled |
-| Theme change with glass and strong blur | about 0.05 s, was about 1 s |
-| Install, update, move, remove | passed |
-| Outside connections during an ordinary chat | 0 |
+| Buttons and navigation in small and large windows | 23 of 23 checks passed |
+| Random input, two runs of 25 seconds | 205 and 454 actions, no crashes |
+| Corrupted settings, forged conversations, missing files | Handled correctly |
+| Theme switching with glass and strong blur | About 0.05 s, previously about 1 s |
+| Installation, update, relocation, removal | Passed |
+| External connections during an ordinary conversation | None |
 
-**Not tested:** other computers, Windows 10, AMD and Intel graphics cards, real Mac and Linux machines.
+**Not covered:** other computers, Windows 10, AMD and Intel graphics cards, physical macOS and Linux machines.

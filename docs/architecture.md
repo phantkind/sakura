@@ -10,8 +10,8 @@ flowchart LR
   N -.->|only when switched on| I[Internet]
 ```
 
-- **Window.** Draws the interface, holds the chat key and starts the Node.js modules.
-- **Node.js modules.** Keep the chats, read attachments and stream answers from the model. The same files run the browser version.
-- **Attachments.** Documents may come from strangers, so each one is read in a separate process that cannot write files, start programs or run longer than 30 seconds.
-- **Engine.** Ollama listens on 127.0.0.1 on a port of its own and never mixes with another Ollama on the computer.
-- **Installer.** One file. It checks downloads against SHA-256 and limits the folder to the current user.
+- **Desktop window.** Renders the interface, holds the encryption key and starts the Node.js modules.
+- **Node.js modules.** Store conversations, process attachments and stream model responses. The browser version uses the same modules.
+- **Attachments.** Files are treated as untrusted. Each one is parsed in a separate process that cannot write files or start programs and is stopped after 30 seconds.
+- **Model runtime.** Ollama listens only on 127.0.0.1, on a dedicated port, separate from any other Ollama instance on the computer.
+- **Installer.** A single executable. It verifies downloads against SHA-256 checksums and restricts access to the installation folder to the current user.

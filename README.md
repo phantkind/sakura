@@ -1,16 +1,16 @@
 <img src="assets/banner.jpg" alt="Sakura. Your AI. Your hardware. Your privacy." width="100%">
 
-# Sakura, local AI for Windows
+# Sakura
 
-**A free, private AI chat with a calm interface. It runs on your own computer.**
+**A private AI assistant for Windows that runs entirely on the user's own hardware.**
 
-You download a model once and keep chatting without internet. There is no account and no cloud service. Chats are encrypted on the disk. From concept to working desktop application in 3 working days.
+Sakura is a desktop application for working with local language models. Once a model has been downloaded, it operates without an internet connection, an account or a cloud service, and all conversations are encrypted on disk. The project went from concept to a working application in three working days.
 
-## Film
+## Product video
 
 https://github.com/user-attachments/assets/1d2f980a-543c-4104-bbfd-be5a6cd53736
 
-*Promo, 32 seconds, with sound*
+*32 seconds, with sound*
 
 ## Interface
 
@@ -20,45 +20,49 @@ https://github.com/user-attachments/assets/1d2f980a-543c-4104-bbfd-be5a6cd53736
 |:---:|:---:|:---:|
 | <img src="assets/theme-night.webp" alt="Sakura at night theme"> | <img src="assets/theme-black.webp" alt="Black theme"> | <img src="assets/theme-graphite.webp" alt="Graphite theme"> |
 
-| A chat with the glass effect | The same chat at night |
+| Conversation with the glass effect | Conversation in the night theme |
 |:---:|:---:|
-| <img src="assets/chat-glass.webp" alt="Chat with the frosted glass effect"> | <img src="assets/chat-night.webp" alt="Chat in the night theme"> |
+| <img src="assets/chat-glass.webp" alt="Conversation with the frosted glass effect"> | <img src="assets/chat-night.webp" alt="Conversation in the night theme"> |
 
-## What it does
+## Key features
 
-- **Answers offline.** The model works on your processor or graphics card.
-- **Reads files.** Documents, tables, PDF and photos.
-- **Creates pictures and short videos** on the same computer.
-- **Finds models** from Ollama, Hugging Face, ModelScope and GitHub.
-- **Protects chats** with encryption and a recovery key.
-- **Speaks** English, Russian and German.
+- **Local inference.** Models run on the user's processor or graphics card.
+- **Document and image input.** Supports text documents, spreadsheets, PDF files and photos.
+- **Image and video generation.** Pictures and short clips are created on the same computer.
+- **Model catalogue.** Search across Ollama, Hugging Face, ModelScope and GitHub.
+- **Encrypted storage.** Conversations are protected with AES-256 and can be restored with a recovery key.
+- **Localisation.** English, Russian and German.
 
 ## Installation
 
 | Welcome | Progress |
 |:---:|:---:|
-| <img src="assets/installer-welcome.webp" alt="Installer, first page"> | <img src="assets/installer-progress.webp" alt="Installer, progress"> |
+| <img src="assets/installer-welcome.webp" alt="Installer, welcome page"> | <img src="assets/installer-progress.webp" alt="Installer, progress page"> |
 
-The app itself takes about 3 MB, models download separately. The installer can also update, move and remove Sakura, or use an Ollama that is already there. Its pages are in Russian for now.
+The application takes about 3 MB; models are downloaded separately. A custom installer handles installation, updates, relocation and removal, and can use an existing Ollama installation. The installer is currently available in Russian only.
 
-## How it is built
+## Technical overview
 
-C# and WPF for the window, Node.js for chats and files, Ollama for the models.
+| Component | Technology |
+|---|---|
+| Desktop interface and installer | C#, WPF |
+| Conversations, attachments, model management | Node.js |
+| Model runtime | Ollama |
 
-[Architecture](docs/architecture.md) · [Security](docs/security.md) · [Testing](docs/testing.md) · [Changelog](CHANGELOG.md)
+Further reading: [Architecture](docs/architecture.md) · [Security](docs/security.md) · [Testing](docs/testing.md) · [Changelog](CHANGELOG.md)
 
 ## My role
 
-I came up with Sakura, set the goals, made the product decisions, tested it by hand and approved the result. The code was written by AI assistants under my direction.
+I initiated the project and was responsible for the product concept, requirements, design decisions, manual testing and final acceptance. The code was written by AI assistants under my direction.
 
-| Me | ChatGPT | Claude |
+| Mykhailo Makhrov | ChatGPT | Claude |
 |---|---|---|
-| Idea, decisions, testing, approval | Concept, early versions, layouts, pictures | Code, installer, encryption, tests, security review |
+| Concept, product decisions, testing, acceptance | Concept development, early versions, layouts, visuals | Implementation, installer, encryption, automated tests, security review |
 
-Some problems I found by using it: the window froze when the theme changed, a heading moved in small windows, there was no way back from the trash. All of them are fixed.
+Issues I identified during manual testing include a window freeze on theme change, a layout shift in small windows and the lack of a way to return from the trash. All of them have been resolved.
 
 ## Source code
 
-The code is in a private repository. I can open access for an employer or show it on a call.
+The source code is kept in a private repository. Access for employers is available on request.
 
 © 2026 Mykhailo Makhrov. All rights reserved.
