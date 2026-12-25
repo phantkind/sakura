@@ -32,7 +32,7 @@ Sakura is a desktop application for working with local language models. Once a m
 - **Image and video generation.** Pictures and short clips are created on the same computer.
 - **Model catalogue.** Search across Ollama, Hugging Face, ModelScope and GitHub.
 - **Encrypted storage.** Conversations are protected with AES-256 and can be restored with a recovery key.
-- **Localisation.** English, Russian and German.
+- **Localisation.** 15 interface languages in a drop-down menu: English, Chinese, Hindi, Spanish, French, Portuguese, Russian, Indonesian, German, Japanese, Turkish, Korean, Italian, Polish and Ukrainian.
 
 ## Installation
 
