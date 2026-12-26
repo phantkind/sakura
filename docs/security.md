@@ -3,7 +3,7 @@
 ## Design
 
 - **Encryption at rest.** Conversations, the conversation list and the trash are encrypted with AES-256-CBC. HMAC-SHA256 detects modified files.
-- **Key management.** The key is generated randomly and protected by Windows under the user's account. A recovery key can be exported.
+- **Key management.** The key is generated randomly. Windows protects it under the user's account, macOS stores it in the Keychain, and on Linux it is kept in a file that only the user can read. A recovery key can be exported.
 - **Network access.** An ordinary conversation sends no data to the internet. Model downloads and Wikipedia search require the user to enable internet access.
 - **Data collection.** There are no accounts, advertising or usage statistics.
 
