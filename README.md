@@ -2,7 +2,7 @@
 
 # Sakura
 
-**A private AI assistant for Windows that runs entirely on the user's own hardware.**
+**A private AI assistant for Windows that runs entirely on the user's own hardware. Versions for macOS and Linux are in beta.**
 
 Sakura is a desktop application for working with local language models. Once a model has been downloaded, it operates without an internet connection, an account or a cloud service, and all conversations are encrypted on disk. The project went from concept to a working application in three working days.
 
@@ -29,12 +29,22 @@ Sakura is a desktop application for working with local language models. Once a m
 - **Local inference.** Models run on the user's processor or graphics card.
 - **Long conversation memory.** The model receives as much of the conversation as fits into its memory, up to 16,384 tokens on computers with 16 GB of RAM, and the window says when the beginning no longer fits.
 - **Document and image input.** Supports text documents of up to 24,000 characters (12,000 with less than 16 GB of RAM), spreadsheets, PDF files and photos. Photos work with any selected model that supports images.
-- **Image and video generation.** Pictures and short clips are created on the same computer.
+- **Image and video generation.** Pictures and short clips are created on the same computer (Windows only).
 - **Model catalogue.** Search across Ollama, Hugging Face, ModelScope and GitHub.
 - **Encrypted storage.** Conversations are protected with AES-256 and can be restored with a recovery key.
-- **Localisation.** 15 interface languages in a drop-down menu: English, Chinese, Hindi, Spanish, French, Portuguese, Russian, Indonesian, German, Japanese, Turkish, Korean, Italian, Polish and Ukrainian.
+- **Localisation.** 15 widely spoken interface languages in a drop-down menu: English, Chinese, Hindi, Spanish, French, Portuguese, Russian, Indonesian, German, Japanese, Turkish, Korean, Italian, Polish and Ukrainian.
 
-## Installation
+## Platforms
+
+| Platform | Form | Status |
+|---|---|---|
+| Windows | Desktop application with its own installer | Main version, all features |
+| macOS 14 or later | Application in its own window, for Apple silicon and Intel | Beta, without image and video generation |
+| Linux | Page in the browser, served from the same computer | Beta, without image and video generation |
+
+All three share the same themes and 15 languages. Conversations are encrypted on each of them.
+
+## Installation on Windows
 
 | Welcome | Progress |
 |:---:|:---:|
@@ -46,7 +56,9 @@ The application takes about 3 MB; models are downloaded separately. A custom ins
 
 | Component | Technology |
 |---|---|
-| Desktop interface and installer | C#, WPF |
+| Windows interface and installer | C#, WPF |
+| macOS window | Swift, WebKit |
+| macOS and Linux interface | HTML, CSS, JavaScript |
 | Conversations, attachments, model management | Node.js |
 | Model runtime | Ollama |
 
